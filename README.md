@@ -1,1 +1,1 @@
-# Amanloc-prototype
+# Amanloc-demo
